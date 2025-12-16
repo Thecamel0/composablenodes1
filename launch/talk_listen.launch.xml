@@ -1,0 +1,29 @@
+<launch>
+    <node pkg="rclcpp_components"
+          exec="component_container"
+          name="my_container"
+          output="screen">
+    </node>
+
+    <load_composable_node target = "my_container">
+        <composable_node pkg="try_com"
+                         plugin="pubsub::TalkListenComponent"
+                         name="talk_listen_node">
+        </composable_node>
+    </load_composable_node>
+</launch>
+
+<!--<launch>
+  <node pkg="try_com" 
+        exec="talk_listen_standalone" 
+        name="talk_listen_node" 
+        output="screen">
+  </node>
+</launch>-->
+
+<!--add_executable(talk_listen_standalone src/standalone.cpp)
+ament_target_dependencies(talk_listen_standalone rclcpp std_msgs)
+target_link_libraries(talk_listen_standalone talk_listen_component)
+
+install(TARGETS talk_listen_standalone
+  DESTINATION lib/${PROJECT_NAME})-->

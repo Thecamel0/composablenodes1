@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/ahmed/ros2_ws/install/custom_msgs/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/ahmed/ros2_ws/src/cnode/include/**",
+        "/home/ahmed/ros2_ws/src/composable_node/include/**",
+        "/home/ahmed/ros2_ws/src/custom_msgs/include/**",
+        "/home/ahmed/ros2_ws/src/pid/include/**",
+        "/home/ahmed/ros2_ws/src/practice/include/**",
+        "/home/ahmed/ros2_ws/src/rb2/include/**",
+        "/home/ahmed/ros2_ws/src/serial/include/**",
+        "/home/ahmed/ros2_ws/src/shm/include/**",
+        "/home/ahmed/ros2_ws/src/try_com/include/**",
+        "include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
